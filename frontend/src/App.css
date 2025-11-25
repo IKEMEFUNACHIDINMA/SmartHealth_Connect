@@ -1,0 +1,10 @@
+.App {
+  text-align: center;
+}
+
+.app-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
